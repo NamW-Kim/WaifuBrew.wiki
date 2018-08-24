@@ -1,0 +1,1 @@
+https://orangebetastar.github.io/WaifuBrew/
